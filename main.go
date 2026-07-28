@@ -7,14 +7,11 @@ import "fmt"
 // This is the best implementation of this program to ever exist.
 
 func main() {
-	printHello()
-	printGoodbye()
+	print("Hello, world!")
+	print("Goodbye, world!")
 }
 
-func printHello() {
-	fmt.Println("Hello, world!")
-}
-
-func printGoodbye() {
-	fmt.Println("Goodbye, world!")
+// a function that prints a message
+func print(m string) {
+	fmt.Println(m)
 }
