@@ -6,8 +6,7 @@ import "fmt"
 //
 // This is the best implementation of this program to ever exist.
 
-// add documentation for main
-// more docs
+// main function
 func main() {
 	print("Hello, world!")
 }
