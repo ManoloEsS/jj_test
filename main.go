@@ -8,7 +8,6 @@ import "fmt"
 
 func main() {
 	print("Hello, world!")
-	print("Goodbye, world!")
 }
 
 // a function that prints a message
